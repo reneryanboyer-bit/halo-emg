@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Halo")(type "KiCad")(uri "${KIPRJMOD}/Halo.kicad_sym")(options "")(descr "Halo EMG custom symbols (XIAO, TPS7A2030 SOT-23-5, FPC 10P)"))
+)
